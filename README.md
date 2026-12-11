@@ -1,7 +1,7 @@
 ### Luis Toubes — Senior Product Engineer (IC)
 
 **Senior Product Engineer (IC), frontend-strong.**
-20+ años modernizando producto sin reescribirlo entero: tests, CI y automatización para poder desplegar sin miedo — también en viernes.
+20+ years modernising products without rewriting them from scratch: tests, CI and automation so you can deploy without fear — even on Fridays.
 
 **Stack:** React · Next.js · TypeScript · Storybook · Cypress · Playwright · CI/CD · Docker
 
@@ -9,4 +9,4 @@
 
 **Contact:** [toubes@gmail.com](mailto:toubes@gmail.com) · [LinkedIn](https://www.linkedin.com/in/toubes/) · [toub.es](https://toub.es)
 
-**Elsewhere:** [Resume (LaTeX → PDF)](https://github.com/xcafebabe/resume-latex) — compiled CV source.
+**Elsewhere:** [Resume (PDF)](https://github.com/xcafebabe/resume-latex/blob/main/pdf/resume.pdf) — compiled CV in LaTeX.
