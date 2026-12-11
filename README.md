@@ -5,7 +5,7 @@
 
 **Stack:** React · Next.js · TypeScript · Storybook · Cypress · Playwright · CI/CD · Docker
 
-**Background:** Gartner (2019–2025) · Munich & Barcelona. Shared component libraries, Core Web Vitals, feature flags and end-to-end/visual testing at scale.
+**Background:** 20+ years across Munich and Barcelona — most recently Gartner (2019–2025): shared component libraries, Core Web Vitals, feature flags and end-to-end/visual testing at scale.
 
 **Contact:** [toubes@gmail.com](mailto:toubes@gmail.com) · [LinkedIn](https://www.linkedin.com/in/toubes/) · [toub.es](https://toub.es)
 
