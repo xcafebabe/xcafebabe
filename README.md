@@ -4,7 +4,7 @@
 modernising React, Next.js and TypeScript apps without starting from scratch:
 pragmatic architecture, automated testing and CI/CD release gates for predictable,
 low-risk deployments. Hands-on lead experience in Munich and Barcelona, focused on
-delivery over management, and shipping without fear — even on Fridays.
+delivery over management, and shipping without fear, even on Fridays.
 
 **Now:** independent platform & AI tooling since January 2026: AI-assisted
 developer workflows, automation pipelines and containerised self-hosted services.
